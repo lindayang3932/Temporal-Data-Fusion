@@ -62,7 +62,7 @@ Developed Python simulations under the following data-generating process:
 - Response probability: alpha(y) = 1 / (1 + exp(-y))
 - True current population mean: 0.5
 
-Compared an oracle estimator using the analytically derived density ratio against a classifier-based estimator using estimated weights.
+Compared an estimator using the analytically derived density ratio against a classifier-based estimator using estimated weights.
 
 Evaluated estimation accuracy, distribution alignment after reweighting, sensitivity to sample size, and variability across repeated simulations.
 
