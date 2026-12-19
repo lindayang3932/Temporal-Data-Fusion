@@ -64,7 +64,6 @@ Developed Python simulations under the following data-generating process:
 
 Compared an estimator using the analytically derived density ratio against a classifier-based estimator using estimated weights.
 
-Evaluated estimation accuracy, distribution alignment after reweighting, sensitivity to sample size, and variability across repeated simulations.
 
 ### 4. Literature Review and Extensions
 
